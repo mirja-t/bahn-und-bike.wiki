@@ -11,7 +11,7 @@
 
 #### 2022-02-10
 
-![dynamically rendered polylines](../assets/images/combined-routes.png "Trainlines rendered dynamically")
+![dynamically rendered polylines](https://github.com/mirja-t/bahn-und-bike/assets/images/combined-routes.png "Trainlines rendered dynamically")
 
 + Add combined veloroute feature 
 When a leg of a chosen cycling path is clicked, possible cycling route combinations are shown, if any exist. If clicked, alternative train stations as start and end point of the trip are listed.
