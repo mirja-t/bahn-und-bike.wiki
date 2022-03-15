@@ -1,0 +1,24 @@
+## To Dos
+
++ Add interactive functionality like activation of more than one veloroute section
++ Improve performance by rendering trainlines from queues rather than arrays
++ Optimize for mobile devices
++ Add data for other cities
++ Add train connections that include a change
++ Add feature to zoom into the map and drag the map
+
+## Change Log
+
+#### 2022-02-10
+
+![dynamically rendered polylines](./assets/images/combined-routes.png "Trainlines rendered dynamically")
+
++ Add combined veloroute feature 
+When a leg of a chosen cycling path is clicked, possible cycling route combinations are shown, if any exist. If clicked, alternative train stations as start and end point of the trip are listed.
+
+#### 2022-03-15
+
++ Added extra hover states for cycling routes on map in order to highlight interactive elements
++ Added list of cycling route legs for an alternative way to activate cycling route legs and show related info
++ Deactivate unrelated train line info when a cycling route leg without connection to previously picked train line
++ Removed separation of functions when last train station or train line is clicked in order to improved user experience
