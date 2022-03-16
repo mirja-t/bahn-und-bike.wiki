@@ -5,7 +5,6 @@
 + Optimize for mobile devices
 + Add data for other cities
 + Add train connections that include a change
-+ Add feature to zoom into the map and drag the map
 
 ## Change Log
 
@@ -22,3 +21,6 @@ When a leg of a chosen cycling path is clicked, possible cycling route combinati
 + Added list of cycling route legs for an alternative way to activate cycling route legs and show related info
 + Deactivate unrelated train line info when a cycling route leg without connection to previously picked train line
 + Removed separation of functions when last train station or train line is clicked in order to improved user experience
+
+#### 2022-03-16
++ Added new feature to make the map draggable and scrollable by user input
