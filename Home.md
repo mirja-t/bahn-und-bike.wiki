@@ -24,3 +24,7 @@ When a leg of a chosen cycling path is clicked, possible cycling route combinati
 
 #### 2022-03-16
 + Added new feature to make the map draggable and scrollable by user input
+
+#### 2022-03-27
++ Improved cycling route selection: Start destination excluded
++ Improved cycling route section grouping: Grouped by available train changes
