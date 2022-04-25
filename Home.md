@@ -28,3 +28,9 @@ When a leg of a chosen cycling path is clicked, possible cycling route combinati
 #### 2022-03-27
 + Improved cycling route selection: Start destination excluded
 + Improved cycling route section grouping: Grouped by available train changes
+
+#### 2022-04-25
++ Improved GUI design
++ New feature trainroutes with connecting trains
++ New checkbox for direct or indirect connections
++ New trainline data structure: tree data
